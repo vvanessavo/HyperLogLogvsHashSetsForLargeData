@@ -1,0 +1,18 @@
+HyperLogLog vs HashSet Experiment
+
+CSII 4103- Group 7
+
+Amy Huang, Lananh Vo, Vanessa Vo
+
+This experiment compares accuract, memory usage, and performance between HyperLogLog and Hashsets for counting unique elements 
+
+Setup Instructions:
+
+1. Install required libraries 
+
+    pip install matplotlib numpy --break-system-packages
+    pip install hyperloglog --break-system-packages
+
+2. Run File
+
+    python3 hll_vs_hashset_experiment.py

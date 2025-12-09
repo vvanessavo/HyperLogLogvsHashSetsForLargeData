@@ -1,0 +1,611 @@
+[
+  {
+    "dataset_size": 1000,
+    "element_type": "uuid",
+    "trials": [
+      {
+        "hash_set": {
+          "count": 1000,
+          "memory_bytes": 117984,
+          "memory_kb": 115.21875,
+          "memory_mb": 0.112518310546875,
+          "time_seconds": 5.1975250244140625e-05,
+          "error_percent": 0.0
+        },
+        "hyperloglog": {
+          "count": 17416,
+          "estimated": 17416,
+          "actual": 1000,
+          "memory_bytes": 131184,
+          "memory_kb": 128.109375,
+          "memory_mb": 0.1251068115234375,
+          "time_seconds": 0.0005199909210205078,
+          "error_percent": 1641.6000000000001
+        },
+        "comparison": {
+          "memory_savings_percent": -11.187957689178196,
+          "memory_ratio": 0.8993779729235273,
+          "time_ratio": 0.09995414947271894
+        }
+      },
+      {
+        "hash_set": {
+          "count": 1000,
+          "memory_bytes": 117984,
+          "memory_kb": 115.21875,
+          "memory_mb": 0.112518310546875,
+          "time_seconds": 4.1961669921875e-05,
+          "error_percent": 0.0
+        },
+        "hyperloglog": {
+          "count": 17417,
+          "estimated": 17417,
+          "actual": 1000,
+          "memory_bytes": 131184,
+          "memory_kb": 128.109375,
+          "memory_mb": 0.1251068115234375,
+          "time_seconds": 0.0005130767822265625,
+          "error_percent": 1641.7000000000003
+        },
+        "comparison": {
+          "memory_savings_percent": -11.187957689178196,
+          "memory_ratio": 0.8993779729235273,
+          "time_ratio": 0.08178438661710037
+        }
+      },
+      {
+        "hash_set": {
+          "count": 1000,
+          "memory_bytes": 117984,
+          "memory_kb": 115.21875,
+          "memory_mb": 0.112518310546875,
+          "time_seconds": 4.315376281738281e-05,
+          "error_percent": 0.0
+        },
+        "hyperloglog": {
+          "count": 17429,
+          "estimated": 17429,
+          "actual": 1000,
+          "memory_bytes": 131184,
+          "memory_kb": 128.109375,
+          "memory_mb": 0.1251068115234375,
+          "time_seconds": 0.0005221366882324219,
+          "error_percent": 1642.8999999999999
+        },
+        "comparison": {
+          "memory_savings_percent": -11.187957689178196,
+          "memory_ratio": 0.8993779729235273,
+          "time_ratio": 0.08264840182648402
+        }
+      }
+    ],
+    "averages": {
+      "hll_error_percent": 1642.0666666666666,
+      "hll_memory_kb": 128.109375,
+      "hash_memory_kb": 115.21875,
+      "memory_savings_percent": -11.187957689178196
+    }
+  },
+  {
+    "dataset_size": 5000,
+    "element_type": "uuid",
+    "trials": [
+      {
+        "hash_set": {
+          "count": 5000,
+          "memory_bytes": 949504,
+          "memory_kb": 927.25,
+          "memory_mb": 0.905517578125,
+          "time_seconds": 0.0002677440643310547,
+          "error_percent": 0.0
+        },
+        "hyperloglog": {
+          "count": 22256,
+          "estimated": 22256,
+          "actual": 5000,
+          "memory_bytes": 131184,
+          "memory_kb": 128.109375,
+          "memory_mb": 0.1251068115234375,
+          "time_seconds": 0.0031859874725341797,
+          "error_percent": 345.12
+        },
+        "comparison": {
+          "memory_savings_percent": 86.18394445942302,
+          "memory_ratio": 7.23795584827418,
+          "time_ratio": 0.08403801541570007
+        }
+      },
+      {
+        "hash_set": {
+          "count": 5000,
+          "memory_bytes": 949504,
+          "memory_kb": 927.25,
+          "memory_mb": 0.905517578125,
+          "time_seconds": 0.0002677440643310547,
+          "error_percent": 0.0
+        },
+        "hyperloglog": {
+          "count": 22151,
+          "estimated": 22151,
+          "actual": 5000,
+          "memory_bytes": 131184,
+          "memory_kb": 128.109375,
+          "memory_mb": 0.1251068115234375,
+          "time_seconds": 0.0026099681854248047,
+          "error_percent": 343.02000000000004
+        },
+        "comparison": {
+          "memory_savings_percent": 86.18394445942302,
+          "memory_ratio": 7.23795584827418,
+          "time_ratio": 0.10258518315520233
+        }
+      },
+      {
+        "hash_set": {
+          "count": 5000,
+          "memory_bytes": 949504,
+          "memory_kb": 927.25,
+          "memory_mb": 0.905517578125,
+          "time_seconds": 0.0002701282501220703,
+          "error_percent": 0.0
+        },
+        "hyperloglog": {
+          "count": 22241,
+          "estimated": 22241,
+          "actual": 5000,
+          "memory_bytes": 131184,
+          "memory_kb": 128.109375,
+          "memory_mb": 0.1251068115234375,
+          "time_seconds": 0.002582073211669922,
+          "error_percent": 344.82
+        },
+        "comparison": {
+          "memory_savings_percent": 86.18394445942302,
+          "memory_ratio": 7.23795584827418,
+          "time_ratio": 0.1046168051708218
+        }
+      }
+    ],
+    "averages": {
+      "hll_error_percent": 344.32,
+      "hll_memory_kb": 128.109375,
+      "hash_memory_kb": 927.25,
+      "memory_savings_percent": 86.18394445942302
+    }
+  },
+  {
+    "dataset_size": 10000,
+    "element_type": "uuid",
+    "trials": [
+      {
+        "hash_set": {
+          "count": 10000,
+          "memory_bytes": 1374504,
+          "memory_kb": 1342.2890625,
+          "memory_mb": 1.3108291625976562,
+          "time_seconds": 0.0004191398620605469,
+          "error_percent": 0.0
+        },
+        "hyperloglog": {
+          "count": 29986,
+          "estimated": 29986,
+          "actual": 10000,
+          "memory_bytes": 131184,
+          "memory_kb": 128.109375,
+          "memory_mb": 0.1251068115234375,
+          "time_seconds": 0.00504302978515625,
+          "error_percent": 199.85999999999999
+        },
+        "comparison": {
+          "memory_savings_percent": 90.45590263833354,
+          "memory_ratio": 10.477680204903036,
+          "time_ratio": 0.0831127080181543
+        }
+      },
+      {
+        "hash_set": {
+          "count": 10000,
+          "memory_bytes": 1374504,
+          "memory_kb": 1342.2890625,
+          "memory_mb": 1.3108291625976562,
+          "time_seconds": 0.0004277229309082031,
+          "error_percent": 0.0
+        },
+        "hyperloglog": {
+          "count": 30280,
+          "estimated": 30280,
+          "actual": 10000,
+          "memory_bytes": 131184,
+          "memory_kb": 128.109375,
+          "memory_mb": 0.1251068115234375,
+          "time_seconds": 0.004992008209228516,
+          "error_percent": 202.8
+        },
+        "comparison": {
+          "memory_savings_percent": 90.45590263833354,
+          "memory_ratio": 10.477680204903036,
+          "time_ratio": 0.08568153596332027
+        }
+      },
+      {
+        "hash_set": {
+          "count": 10000,
+          "memory_bytes": 1374504,
+          "memory_kb": 1342.2890625,
+          "memory_mb": 1.3108291625976562,
+          "time_seconds": 0.0004589557647705078,
+          "error_percent": 0.0
+        },
+        "hyperloglog": {
+          "count": 30039,
+          "estimated": 30039,
+          "actual": 10000,
+          "memory_bytes": 131184,
+          "memory_kb": 128.109375,
+          "memory_mb": 0.1251068115234375,
+          "time_seconds": 0.005072116851806641,
+          "error_percent": 200.39
+        },
+        "comparison": {
+          "memory_savings_percent": 90.45590263833354,
+          "memory_ratio": 10.477680204903036,
+          "time_ratio": 0.0904860392967942
+        }
+      }
+    ],
+    "averages": {
+      "hll_error_percent": 201.01666666666665,
+      "hll_memory_kb": 128.109375,
+      "hash_memory_kb": 1342.2890625,
+      "memory_savings_percent": 90.45590263833354
+    }
+  },
+  {
+    "dataset_size": 50000,
+    "element_type": "uuid",
+    "trials": [
+      {
+        "hash_set": {
+          "count": 50000,
+          "memory_bytes": 6347368,
+          "memory_kb": 6198.6015625,
+          "memory_mb": 6.053321838378906,
+          "time_seconds": 0.002187013626098633,
+          "error_percent": 0.0
+        },
+        "hyperloglog": {
+          "count": 50603,
+          "estimated": 50603,
+          "actual": 50000,
+          "memory_bytes": 131184,
+          "memory_kb": 128.109375,
+          "memory_mb": 0.1251068115234375,
+          "time_seconds": 0.025157928466796875,
+          "error_percent": 1.206
+        },
+        "comparison": {
+          "memory_savings_percent": 97.93325359424567,
+          "memory_ratio": 48.38522990608611,
+          "time_ratio": 0.08693138741470811
+        }
+      },
+      {
+        "hash_set": {
+          "count": 50000,
+          "memory_bytes": 6347368,
+          "memory_kb": 6198.6015625,
+          "memory_mb": 6.053321838378906,
+          "time_seconds": 0.0022699832916259766,
+          "error_percent": 0.0
+        },
+        "hyperloglog": {
+          "count": 50659,
+          "estimated": 50659,
+          "actual": 50000,
+          "memory_bytes": 131184,
+          "memory_kb": 128.109375,
+          "memory_mb": 0.1251068115234375,
+          "time_seconds": 0.02566385269165039,
+          "error_percent": 1.318
+        },
+        "comparison": {
+          "memory_savings_percent": 97.93325359424567,
+          "memory_ratio": 48.38522990608611,
+          "time_ratio": 0.08845060478251983
+        }
+      },
+      {
+        "hash_set": {
+          "count": 50000,
+          "memory_bytes": 6347368,
+          "memory_kb": 6198.6015625,
+          "memory_mb": 6.053321838378906,
+          "time_seconds": 0.0022420883178710938,
+          "error_percent": 0.0
+        },
+        "hyperloglog": {
+          "count": 50294,
+          "estimated": 50294,
+          "actual": 50000,
+          "memory_bytes": 131184,
+          "memory_kb": 128.109375,
+          "memory_mb": 0.1251068115234375,
+          "time_seconds": 0.026504039764404297,
+          "error_percent": 0.588
+        },
+        "comparison": {
+          "memory_savings_percent": 97.93325359424567,
+          "memory_ratio": 48.38522990608611,
+          "time_ratio": 0.08459421046003274
+        }
+      }
+    ],
+    "averages": {
+      "hll_error_percent": 1.0373333333333334,
+      "hll_memory_kb": 128.109375,
+      "hash_memory_kb": 6198.6015625,
+      "memory_savings_percent": 97.93325359424567
+    }
+  },
+  {
+    "dataset_size": 100000,
+    "element_type": "uuid",
+    "trials": [
+      {
+        "hash_set": {
+          "count": 100000,
+          "memory_bytes": 12694520,
+          "memory_kb": 12396.9921875,
+          "memory_mb": 12.106437683105469,
+          "time_seconds": 0.005715370178222656,
+          "error_percent": 0.0
+        },
+        "hyperloglog": {
+          "count": 100182,
+          "estimated": 100182,
+          "actual": 100000,
+          "memory_bytes": 131184,
+          "memory_kb": 128.109375,
+          "memory_mb": 0.1251068115234375,
+          "time_seconds": 0.051210880279541016,
+          "error_percent": 0.182
+        },
+        "comparison": {
+          "memory_savings_percent": 98.96660921405457,
+          "memory_ratio": 96.76881326991096,
+          "time_ratio": 0.11160460720504298
+        }
+      },
+      {
+        "hash_set": {
+          "count": 100000,
+          "memory_bytes": 12694520,
+          "memory_kb": 12396.9921875,
+          "memory_mb": 12.106437683105469,
+          "time_seconds": 0.0068721771240234375,
+          "error_percent": 0.0
+        },
+        "hyperloglog": {
+          "count": 100896,
+          "estimated": 100896,
+          "actual": 100000,
+          "memory_bytes": 131184,
+          "memory_kb": 128.109375,
+          "memory_mb": 0.1251068115234375,
+          "time_seconds": 0.0509181022644043,
+          "error_percent": 0.8959999999999999
+        },
+        "comparison": {
+          "memory_savings_percent": 98.96660921405457,
+          "memory_ratio": 96.76881326991096,
+          "time_ratio": 0.1349653034659075
+        }
+      },
+      {
+        "hash_set": {
+          "count": 100000,
+          "memory_bytes": 12694520,
+          "memory_kb": 12396.9921875,
+          "memory_mb": 12.106437683105469,
+          "time_seconds": 0.005841970443725586,
+          "error_percent": 0.0
+        },
+        "hyperloglog": {
+          "count": 99640,
+          "estimated": 99640,
+          "actual": 100000,
+          "memory_bytes": 131184,
+          "memory_kb": 128.109375,
+          "memory_mb": 0.1251068115234375,
+          "time_seconds": 0.050495147705078125,
+          "error_percent": 0.36
+        },
+        "comparison": {
+          "memory_savings_percent": 98.96660921405457,
+          "memory_ratio": 96.76881326991096,
+          "time_ratio": 0.11569369947873386
+        }
+      }
+    ],
+    "averages": {
+      "hll_error_percent": 0.4793333333333332,
+      "hll_memory_kb": 128.109375,
+      "hash_memory_kb": 12396.9921875,
+      "memory_savings_percent": 98.96660921405457
+    }
+  },
+  {
+    "dataset_size": 500000,
+    "element_type": "uuid",
+    "trials": [
+      {
+        "hash_set": {
+          "count": 500000,
+          "memory_bytes": 59277432,
+          "memory_kb": 57888.1171875,
+          "memory_mb": 56.53136444091797,
+          "time_seconds": 0.039492130279541016,
+          "error_percent": 0.0
+        },
+        "hyperloglog": {
+          "count": 507922,
+          "estimated": 507922,
+          "actual": 500000,
+          "memory_bytes": 131184,
+          "memory_kb": 128.109375,
+          "memory_mb": 0.1251068115234375,
+          "time_seconds": 0.25375914573669434,
+          "error_percent": 1.5844
+        },
+        "comparison": {
+          "memory_savings_percent": 99.77869486653876,
+          "memory_ratio": 451.86480058543725,
+          "time_ratio": 0.1556284017464295
+        }
+      },
+      {
+        "hash_set": {
+          "count": 500000,
+          "memory_bytes": 59277432,
+          "memory_kb": 57888.1171875,
+          "memory_mb": 56.53136444091797,
+          "time_seconds": 0.03757309913635254,
+          "error_percent": 0.0
+        },
+        "hyperloglog": {
+          "count": 500792,
+          "estimated": 500792,
+          "actual": 500000,
+          "memory_bytes": 131184,
+          "memory_kb": 128.109375,
+          "memory_mb": 0.1251068115234375,
+          "time_seconds": 0.2621910572052002,
+          "error_percent": 0.15839999999999999
+        },
+        "comparison": {
+          "memory_savings_percent": 99.77869486653876,
+          "memory_ratio": 451.86480058543725,
+          "time_ratio": 0.14330427413070185
+        }
+      },
+      {
+        "hash_set": {
+          "count": 500000,
+          "memory_bytes": 59277432,
+          "memory_kb": 57888.1171875,
+          "memory_mb": 56.53136444091797,
+          "time_seconds": 0.03936004638671875,
+          "error_percent": 0.0
+        },
+        "hyperloglog": {
+          "count": 502948,
+          "estimated": 502948,
+          "actual": 500000,
+          "memory_bytes": 131184,
+          "memory_kb": 128.109375,
+          "memory_mb": 0.1251068115234375,
+          "time_seconds": 0.2570328712463379,
+          "error_percent": 0.5896
+        },
+        "comparison": {
+          "memory_savings_percent": 99.77869486653876,
+          "memory_ratio": 451.86480058543725,
+          "time_ratio": 0.15313234527499966
+        }
+      }
+    ],
+    "averages": {
+      "hll_error_percent": 0.7774666666666666,
+      "hll_memory_kb": 128.109375,
+      "hash_memory_kb": 57888.1171875,
+      "memory_savings_percent": 99.77869486653874
+    }
+  },
+  {
+    "dataset_size": 1000000,
+    "element_type": "uuid",
+    "trials": [
+      {
+        "hash_set": {
+          "count": 1000000,
+          "memory_bytes": 118554648,
+          "memory_kb": 115776.0234375,
+          "memory_mb": 113.0625228881836,
+          "time_seconds": 0.0965261459350586,
+          "error_percent": 0.0
+        },
+        "hyperloglog": {
+          "count": 1004738,
+          "estimated": 1004738,
+          "actual": 1000000,
+          "memory_bytes": 131184,
+          "memory_kb": 128.109375,
+          "memory_mb": 0.1251068115234375,
+          "time_seconds": 0.5270321369171143,
+          "error_percent": 0.4738
+        },
+        "comparison": {
+          "memory_savings_percent": 99.88934723166652,
+          "memory_ratio": 903.7279546286132,
+          "time_ratio": 0.1831503985690329
+        }
+      },
+      {
+        "hash_set": {
+          "count": 1000000,
+          "memory_bytes": 118554648,
+          "memory_kb": 115776.0234375,
+          "memory_mb": 113.0625228881836,
+          "time_seconds": 0.08422398567199707,
+          "error_percent": 0.0
+        },
+        "hyperloglog": {
+          "count": 1011237,
+          "estimated": 1011237,
+          "actual": 1000000,
+          "memory_bytes": 131184,
+          "memory_kb": 128.109375,
+          "memory_mb": 0.1251068115234375,
+          "time_seconds": 0.5188961029052734,
+          "error_percent": 1.1237000000000001
+        },
+        "comparison": {
+          "memory_savings_percent": 99.88934723166652,
+          "memory_ratio": 903.7279546286132,
+          "time_ratio": 0.16231377572587494
+        }
+      },
+      {
+        "hash_set": {
+          "count": 1000000,
+          "memory_bytes": 118554648,
+          "memory_kb": 115776.0234375,
+          "memory_mb": 113.0625228881836,
+          "time_seconds": 0.07038998603820801,
+          "error_percent": 0.0
+        },
+        "hyperloglog": {
+          "count": 975375,
+          "estimated": 975375,
+          "actual": 1000000,
+          "memory_bytes": 131184,
+          "memory_kb": 128.109375,
+          "memory_mb": 0.1251068115234375,
+          "time_seconds": 0.5053391456604004,
+          "error_percent": 2.4625
+        },
+        "comparison": {
+          "memory_savings_percent": 99.88934723166652,
+          "memory_ratio": 903.7279546286132,
+          "time_ratio": 0.13929256548336294
+        }
+      }
+    ],
+    "averages": {
+      "hll_error_percent": 1.3533333333333335,
+      "hll_memory_kb": 128.109375,
+      "hash_memory_kb": 115776.0234375,
+      "memory_savings_percent": 99.88934723166652
+    }
+  }
+]
